@@ -10,19 +10,18 @@ Utilize o comando "man" para ler o manual de um comando, caso tenha dúvidas sob
 
 `man chmod`
 
-Entrega:
+## Entrega:
 
 Submeter via Moodle um arquivo contendo a saída dos comandos (basta copiar/colar do terminal).
 
-IMPORTANTE: nesse semestre teremos tanto alunos de forma on-line quanto presencial executando a mesma atividade. Por isso, o roteiro vai ter algumas marcações em VERMELHO para diferenciar o que muda para quem estiver trabalhando de casa.
+IMPORTANTE: esse roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
 
-0. Acessando a máquina Linux:
+# Roteiro
 
-ON-LINE: Para quem estiver trabalhando remotamente, é necessário se conectar a um servidor remoto via SSH. Caso esteja usando Windows, consultar as instruções de acesso via PuTTY disponibilizadas no Moodle. Caso esteja usando Linux ou MAC, abrir um terminal e executar os seguintes comandos:
+1. Acessando a máquina Linux:
 
-chmod 400 infrati2021.pem
+**ON-LINE:** Para quem estiver trabalhando remotamente, é necessário se conectar a um servidor remoto via SSH. Ver instruções no Moodle.
 
-ssh -i "infrati2021.pem" ubuntu@54.198.0.23
 Quem estiver no modelo presencial, basta abrir um terminal e pular para o próximo passo.
 
 Configuração Básica

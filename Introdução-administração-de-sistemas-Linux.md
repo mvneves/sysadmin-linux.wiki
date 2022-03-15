@@ -200,13 +200,19 @@ rm arquivo.txt
 rm -rf diretorio
 </pre>
 
+## Trabalhando com servidores remotos
+
 ### 24. Conectar via SSH a um computador remoto
 
 ON-LINE: pular esse item.
 
 Logar em um computador remoto via SSH.
 
-### ssh labredes@10.32.143.132
+Obs: escolher o endereço IP de uma das máquinas do laboratório.
+
+<pre>
+ssh labredes@10.32.143.132
+</pre>
 
 Deslogar do computador:
 
@@ -234,7 +240,7 @@ ON-LINE: pular esse item.
 scp -r diretorio labredes@ip-da-maquinaremota:~/
 </pre>
 
-Gerenciamento de pacotes:
+## Gerenciamento de pacotes:
 
 ### 27. Atualizar base de dados de pacotes:
 
@@ -264,7 +270,7 @@ htop
 # apt-get remove htop
 </pre>
 
-Trabalhando com Shell Scripts
+## Trabalhando com Shell Scripts
 
 ### 31. Editando arquivos em modo texto:
 
@@ -351,6 +357,7 @@ do
     echo "Hello $i"
 done
 </pre>
+
 
 <pre>
 #!/bin/bash

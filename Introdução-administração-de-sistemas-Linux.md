@@ -43,7 +43,7 @@ Quem estiver no modelo presencial, basta abrir um terminal e pular para o próxi
 
 Para versões atuais do Ubuntu (16.04 ou mais novos):
 
-`# hostnamectl set-hostname example_hostname`
+# `hostnamectl set-hostname example_hostname`
 
 Para versões anteriores:
 

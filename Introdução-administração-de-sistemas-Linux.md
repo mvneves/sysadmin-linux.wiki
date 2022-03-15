@@ -12,13 +12,13 @@ Utilize o comando "man" para ler o manual de um comando, caso tenha dúvidas sob
 
 ## Entrega:
 
-`Submeter via Moodle um arquivo contendo a saída dos comandos (basta copiar/colar do terminal).`
+Submeter via Moodle um arquivo contendo a saída dos comandos (basta copiar/colar do terminal).
 
-`IMPORTANTE: ess`e roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
+IMPORTANTE: esse roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
 
 # Roteiro
 
-1. Acessando a máquina Linux:
+Acessando a máquina Linux:
 
 **ON-LINE:** Para quem estiver trabalhando remotamente, é necessário se conectar a um servidor remoto via SSH. Ver instruções no Moodle.
 
@@ -26,7 +26,7 @@ Quem estiver no modelo presencial, basta abrir um terminal e pular para o próxi
 
 ## Configuração Básica
 
-2. Verificar a distribuição e versão do sistema operacional:
+### 1. Verificar a distribuição e versão do sistema operacional:
 
 `lsb_release -a`
 

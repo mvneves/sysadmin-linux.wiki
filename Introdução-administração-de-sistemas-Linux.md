@@ -36,19 +36,19 @@ Quem estiver no modelo presencial, basta abrir um terminal e pular para o próxi
 
 4. Verificar o nome do computador:
 
-`hostname`
-`hostname -f`
+`hostname
+hostname -f`
 
 3. Alterar o nome do computador:
 
 Para versões atuais do Ubuntu (16.04 ou mais novos):
 
-# `hostnamectl set-hostname example_hostname`
+`# hostnamectl set-hostname example_hostname`
 
 Para versões anteriores:
 
-# echo "exemplo" > /etc/hostname
-# hostname -F /etc/hostname
+`# echo "exemplo" > /etc/hostname
+# hostname -F /etc/hostname`
 
 
 Diagnóstico do sistema

@@ -28,22 +28,22 @@ Quem estiver no modelo presencial, basta abrir um terminal e pular para o próxi
 
 2. Verificar a distribuição e versão do sistema operacional:
 
-lsb_release -a
+`lsb_release -a`
 
 3. Verificar a versão do kernel do sistema operacional:
 
-uname -a
+`uname -a`
 
 4. Verificar o nome do computador:
 
-hostname
-hostname -f
+`hostname`
+`hostname -f`
 
 3. Alterar o nome do computador:
 
 Para versões atuais do Ubuntu (16.04 ou mais novos):
 
-# hostnamectl set-hostname example_hostname
+`# hostnamectl set-hostname example_hostname`
 
 Para versões anteriores:
 

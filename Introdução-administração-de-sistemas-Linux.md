@@ -361,6 +361,7 @@ done
 
 <pre>
 #!/bin/bash
+
 echo "Lista de arquivos:"
 for i in `ls -1`
 do

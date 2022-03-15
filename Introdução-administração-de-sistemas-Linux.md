@@ -1,5 +1,5 @@
 
-Introducão
+# Introducão
 
 Esse material é focado na distribuição Ubuntu Linux. Os comandos em outras distribuições podem ser um pouco diferentes, mas a ideia é a mesma.
 
@@ -8,7 +8,7 @@ Utilize o comando "sudo su" para virar root.
 
 Utilize o comando "man" para ler o manual de um comando, caso tenha dúvidas sobre seu funcionamento. Exemplo:
 
-man chmod
+`man chmod`
 
 Entrega:
 

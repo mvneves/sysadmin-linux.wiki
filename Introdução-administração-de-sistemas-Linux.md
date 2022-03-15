@@ -12,9 +12,9 @@ Utilize o comando "man" para ler o manual de um comando, caso tenha dúvidas sob
 
 ## Entrega:
 
-Submeter via Moodle um arquivo contendo a saída dos comandos (basta copiar/colar do terminal).
+`Submeter via Moodle um arquivo contendo a saída dos comandos (basta copiar/colar do terminal).`
 
-IMPORTANTE: esse roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
+`IMPORTANTE: ess`e roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
 
 # Roteiro
 
@@ -36,8 +36,10 @@ Quem estiver no modelo presencial, basta abrir um terminal e pular para o próxi
 
 4. Verificar o nome do computador:
 
-`hostname
-hostname -f`
+<pre>
+hostname
+hostname -f
+</pre>
 
 3. Alterar o nome do computador:
 

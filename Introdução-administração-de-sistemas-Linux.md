@@ -24,13 +24,17 @@ IMPORTANTE: esse roteiro de atividades foi pensando para ser executado tanto por
 
 Quem estiver no modelo presencial, basta abrir um terminal e pular para o próximo passo.
 
-Configuração Básica
+## Configuração Básica
 
-1. Verificar a versão do sistema operacional:
+2. Verificar a distribuição e versão do sistema operacional:
 
 lsb_release -a
 
-2. Verificar o nome do computador:
+3. Verificar a versão do kernel do sistema operacional:
+
+uname -a
+
+4. Verificar o nome do computador:
 
 hostname
 hostname -f

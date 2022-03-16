@@ -121,7 +121,13 @@ ping -c 4 www.google.com
 ### 13. Verificar endereço IP da interface de rede:
 
 <pre>
-ifconfig
+# ifconfig
+</pre>
+
+ou
+
+<pre>
+ip address
 </pre>
 
 ### 14. Listar todos os computadores ligados na rede local

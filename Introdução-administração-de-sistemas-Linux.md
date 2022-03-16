@@ -38,14 +38,14 @@ lsb_release -a
 uname -a
 </pre>
 
-4. Verificar o nome do computador:
+### 3. Verificar o nome do computador:
 
 <pre>
 hostname
 hostname -f
 </pre>
 
-### 3. Alterar o nome do computador:
+### 4. Alterar o nome do computador:
 
 Para versões atuais do Ubuntu (16.04 ou mais novos):
 
@@ -63,25 +63,25 @@ Para versões anteriores:
 
 ## Diagnóstico do sistema
 
-### 4. Verificar a utilização de memória:
+### 5. Verificar a utilização de memória:
 
 <pre>
 free -m
 </pre>
 
-### 5. Monitorar a utilização de CPU, memória e processos em execução:
+### 6. Monitorar a utilização de CPU, memória e processos em execução:
 
 <pre>
 top
 </pre>
 
-### 6. Listar todos os processos em execução
+### 7. Listar todos os processos em execução
 
 <pre>
 ps auxf
 </pre>
 
-### 7. Matar um processo
+### 8. Matar um processo
 
 ON-LINE: pular esse item para não matar processos dos colegas
 
@@ -91,19 +91,19 @@ kill -9 PID
 
 Onde PID é o número identificador do processo.
 
-### 8. Monitorar o uso de I/O:
+### 9. Monitorar o uso de I/O:
 
 <pre>
 vmstat 1 20
 </pre>
 
-### 9. Verificar utilização de espaço em disco de cada partição:
+### 10. Verificar utilização de espaço em disco de cada partição:
 
 <pre>
 df -h
 </pre>
 
-### 10. Listar arquivos abertos e os processos que estão usando os arquivos:
+### 11. Listar arquivos abertos e os processos que estão usando os arquivos:
 
 <pre>
 lsof
@@ -112,27 +112,33 @@ lsof | more
 
 ## Diagnóstico de rede
 
-### 11. Verificar conectividade de rede
+### 12. Verificar conectividade de rede
 
 <pre>
 ping -c 4 www.google.com
 </pre>
 
-### 12. Verificar endereço IP da interface de rede:
+### 13. Verificar endereço IP da interface de rede:
 
 <pre>
 ifconfig
 </pre>
 
+### 14. Listar todos os computadores ligados na rede local
+
+<pre>
+# nmap -sP 10.32.143.0/24
+</pre>
+
 ## Gerenciamento de arquivos
 
-### 13. Listar arquivos do diretório local:
+### 15. Listar arquivos do diretório local:
 
 <pre>
 ls -l
 </pre>
 
-### 14. Listar arquivos e diretórios ocultos:
+### 16. Listar arquivos e diretórios ocultos:
 
 Diretórios ocultos no Linux possuem um . no inicio do nome.
 
@@ -140,25 +146,25 @@ Diretórios ocultos no Linux possuem um . no inicio do nome.
 ls -la
 </pre>
 
-### 15. Criar um diretório:
+### 17. Criar um diretório:
 
 <pre>
 mkdir diretorio
 </pre>
 
-### 16. Entrar em um diretório:
+### 18. Entrar em um diretório:
 
 <pre>
 cd diretorio
 </pre>
 
-### 17. Criar um arquivo vazio:
+### 19. Criar um arquivo vazio:
 
 <pre>
 touch arquivo.txt
 </pre>
 
-### 18. Adicionar conteúdo a um arquivo usando o cat:
+### 20. Adicionar conteúdo a um arquivo usando o cat:
 
 <pre>
 cat > arquivo.txt
@@ -168,19 +174,19 @@ exemplo de conteúdo
 
 CONTROL+D
 
-### 19. Adicionar uma linha ao final do arquivo:
+### 21. Adicionar uma linha ao final do arquivo:
 
 <pre>
 echo "exemplo linha" >> arquivo.txt
 </pre>
 
-### 20. Verificar o conteúdo de um arquivo:
+### 22. Verificar o conteúdo de um arquivo:
 
 <pre>
 cat arquivo.txt
 </pre>
 
-### 21. Criar um link simbólico:
+### 23. Criar um link simbólico:
 
 <pre>
 ln -s /etc/hosts arquivo2.txt
@@ -188,13 +194,13 @@ ls -l
 cat arquivo2.txt
 </pre>
 
-### 22. Apagar um arquivo:
+### 24. Apagar um arquivo:
 
 <pre>
 rm arquivo.txt
 </pre>
 
-### 23. Apagar um diretório:
+### 25. Apagar um diretório:
 
 <pre>
 rm -rf diretorio
@@ -202,7 +208,7 @@ rm -rf diretorio
 
 ## Trabalhando com servidores remotos
 
-### 24. Conectar via SSH a um computador remoto
+### 26. Conectar via SSH a um computador remoto
 
 ON-LINE: pular esse item.
 
@@ -220,7 +226,7 @@ Deslogar do computador:
 exit
 </pre>
 
-### 25. Copiar arquivos para um computador remoto:
+### 27. Copiar arquivos para um computador remoto:
 
 ON-LINE: pular esse item.
 
@@ -232,7 +238,7 @@ scp local.txt labredes@ip-da-maquinaremota:~/
 
 O arquivo local.txt será copiado da máquina local para o diretório home (~/) da máquina remota
 
-### 26. Copiar um diretório para um computador remoto:
+### 28. Copiar um diretório para um computador remoto:
 
 ON-LINE: pular esse item.
 
@@ -242,19 +248,19 @@ scp -r diretorio labredes@ip-da-maquinaremota:~/
 
 ## Gerenciamento de pacotes:
 
-### 27. Atualizar base de dados de pacotes:
+### 29. Atualizar base de dados de pacotes:
 
 <pre>
 # apt-get update
 </pre>
 
-### 28. Buscar por um pacote através do nome ou parte do nome:
+### 30. Buscar por um pacote através do nome ou parte do nome:
 
 <pre>
 apt-cache search htop
 </pre>
 
-### 29. Instalar um pacote:
+### 31. Instalar um pacote:
 
 <pre>
 # apt-get install htop
@@ -264,7 +270,7 @@ apt-cache search htop
 htop
 </pre>
 
-### 30. Desinstalar um pacote:
+### 32. Desinstalar um pacote:
 
 <pre>
 # apt-get remove htop
@@ -272,7 +278,7 @@ htop
 
 ## Trabalhando com Shell Scripts
 
-### 31. Editando arquivos em modo texto:
+### 33. Editando arquivos em modo texto:
 
 As principais opções são nano (mais fácil) e vim.
 
@@ -288,7 +294,7 @@ vim teste.sh
 
 Obs: para sair do vim, pressione ESC, depois :!q
 
-### 32. Criar seu primeiro script:
+### 34. Criar seu primeiro script:
 
 Adicionar o seguinte conteúdo:
 
@@ -298,19 +304,19 @@ Adicionar o seguinte conteúdo:
 echo "Hello world"
 </pre>
 
-### 33. Dar permissão de execução para o script:
+### 35. Dar permissão de execução para o script:
 
 <pre>
 chmod u+x teste.sh
 </pre>
 
-### 34. Executar o script:
+### 36. Executar o script:
 
 <pre>
 ./teste.sh
 </pre>
 
-### 35. Obter a saída de um arquivo dentro do script:
+### 37. Obter a saída de um arquivo dentro do script:
 
 <pre>
 #!/bin/bash
@@ -321,7 +327,7 @@ echo $x
 </pre>
 
 
-### 36. Obter o retorno de um comando executado:
+### 38. Obter o retorno de um comando executado:
 
 O comando normalmente retorna zero se foi executado com sucesso ou 1 se ocorreu um erro.
 
@@ -332,7 +338,7 @@ date
 echo $?
 </pre>
 
-### 37. Utilizar if/else:
+### 39. Utilizar if/else:
 
 <pre>
 #!/bin/bash
@@ -347,7 +353,7 @@ else
 fi
 </pre>
 
-### 38. Utilizar laço for:
+### 40. Utilizar laço for:
 
 <pre>
 #!/bin/bash

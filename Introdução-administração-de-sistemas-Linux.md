@@ -107,6 +107,11 @@ df -h
 
 <pre>
 lsof
+</pre>
+
+Obs: para comandos que possuem um saída muito longa, pode-se utilizar um "pipe" seguido do comando more.
+
+<pre>
 lsof | more
 </pre>
 

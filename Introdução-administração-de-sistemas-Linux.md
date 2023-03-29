@@ -75,6 +75,8 @@ free -m
 top
 </pre>
 
+Pressione 'q' para sair do comando.
+
 ### 7. Listar todos os processos em execução
 
 <pre>
@@ -303,11 +305,11 @@ ou
 vim teste.sh
 </pre>
 
-Obs: para sair do vim, pressione ESC, depois :!q
+Obs: para sair do vim, pressione ESC, depois :!q para sair sem salvar ou :wq para sair salvando as modificações.
 
 ### 34. Criar seu primeiro script:
 
-Adicionar o seguinte conteúdo:
+Criar um arquivo teste.sh e adicionar o seguinte conteúdo:
 
 <pre>
 #!/bin/bash

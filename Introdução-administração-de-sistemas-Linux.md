@@ -1,7 +1,9 @@
 
 # Introducão
 
-Esse material é focado na distribuição Ubuntu Linux. Os comandos em outras distribuições podem ser um pouco diferentes, mas a ideia é a mesma.
+Esse material apresenta os principais comandos para utilização do sistema operacional Linux pela linha de comando. Ele foi criado para servir como um roteiro de estudo em laboratório. 
+
+O material é focado na distribuição Ubuntu Linux, mas a maioria dos comandos deve funciona para também para demais distribuições.
 
 Comandos que contêm o símbolo # na frente, devem ser executados como usuário administrador (root).
 Utilize o comando "sudo su" para virar root.
@@ -10,19 +12,15 @@ Utilize o comando "man" para ler o manual de um comando, caso tenha dúvidas sob
 
 `man chmod`
 
-## Entrega:
-
-Submeter via Moodle um arquivo contendo a saída dos comandos (basta copiar/colar do terminal).
-
-IMPORTANTE: esse roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
+IMPORTANTE: esse roteiro de atividades foi pensando para ser executado tanto por alunos no laboratório de forma presencial, quanto para alunos remotos/on-line, neste caso utilizado uma máquina virtual na nuvem. Por isso, o roteiro vai ter algumas marcações em **ON-LINE** para diferenciar o que muda para quem estiver trabalhando de casa.
 
 # Roteiro
 
 Acessando a máquina Linux:
 
-**ON-LINE:** Para quem estiver trabalhando remotamente, é necessário se conectar a um servidor remoto via SSH. Ver instruções no Moodle.
+**ON-LINE:** Para quem estiver trabalhando remotamente, é necessário se conectar a um servidor remoto via SSH antes de começar.
 
-Quem estiver no modelo presencial, basta abrir um terminal e pular para o próximo passo.
+Quem estiver no modelo presencial, basta abrir um terminal e começar.
 
 ## Configuração Básica
 
@@ -357,7 +355,7 @@ echo $?
 #!/bin/bash
         
 x=1
- 
+
 if [ $x -eq 0 ]
 then
     echo "OK"
